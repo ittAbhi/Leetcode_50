@@ -12,7 +12,10 @@ WHERE CHAR_LENGTH(CONTENT) > 15;
 **Length** : return length of bytes.
 
 ## Comparison
-\| **Feature** \| **Length()** \| \| **CHAR_LENGTH()** \|
-\| Counts \| Bytes \| \| Characters \|
-\| English text \| Usually same \| \| Usually same \|
-\| Hindi text \| More bytes \| \| Character count \|
+
+| Feature | LENGTH() | CHAR_LENGTH() |
+|---|---|---|
+| Counts | Bytes | Characters |
+| English text | Usually same | Usually same |
+| Hindi text | More bytes | Character count |
+
